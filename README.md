@@ -8,21 +8,21 @@ Assets may have been created with AI assistance. Assets may require custom nodes
 </div>
 
 ### Table of Contents
-- [2:3](#2:3)
+- [2x3](#2x3)
 - [Extrude](#extrude)
 - [Crop](#crop)
 - [Cutout](#cutout)
-- [Ideogram 4.6 Masked Edit](#ideogram-4.6-masked-edit)
+- [Ideogram 4.6 Masked Edit](#ideogram-46-masked-edit)
 - [Info](#info)
 
-# 2:3
+# 2x3
 
 <div align="center">
 
 ![TwoThree1](images/twothree1.png)
 </div>
 
-This algorithm calculates how many pixels would need to be added or subtracted to each dimension to reach a 2:3 aspect ratio. It accounts for orientation and calculates the upper and lower bound at the same time.
+This subgraph calculates how many pixels would need to be added or subtracted to each dimension to reach a 2x3 aspect ratio. It accounts for orientation and calculates the upper and lower bound at the same time.
 
 <div align="center">
 
@@ -58,7 +58,7 @@ This crop subgraph simplifies Comfy's crop node to make it easy to use like it s
 
 <div align="center">
 
-![Crop1](images/crop1.png)
+![Crop2](images/crop2.png)
 </div>
 
 The original crop node is used inside the subgraph, but is being deprecated and replaced with a node that only works with nodes 2.0. The node still exists in the code but you can't search for it anymore. [#17748](https://github.com/Comfy-Org/ComfyUI_frontend/issues/17748)
@@ -98,7 +98,7 @@ The Mask subgraph also pads the image to 32 pixels on both edges to avoid pixel 
 ![Ideogram3](images/ideogram3.png)
 </div>
 
-The Edit subgraph crops the extra padding after the edit and the image is composited with the original and the mask.
+The Edit subgraph crops the extra padding afterward and the image is composited with the original and mask.
 
 # Info
 
