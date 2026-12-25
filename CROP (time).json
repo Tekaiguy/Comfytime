@@ -1,0 +1,953 @@
+{
+  "id": "1e5220af-7a9c-4e1d-9ee2-10c02965a87e",
+  "revision": 0,
+  "last_node_id": 5282,
+  "last_link_id": 11419,
+  "nodes": [
+    {
+      "id": 2149,
+      "type": "LoadImage",
+      "pos": [
+        6590,
+        -2770
+      ],
+      "size": [
+        210,
+        330
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            11418
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "example.png",
+        "image"
+      ],
+      "widgets_values_named": {
+        "image": "example.png",
+        "upload": "image"
+      }
+    },
+    {
+      "id": 2150,
+      "type": "PreviewImage",
+      "pos": [
+        7070,
+        -2770
+      ],
+      "size": [
+        210,
+        330
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      },
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 11419
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ]
+    },
+    {
+      "id": 5282,
+      "type": "09bdb928-69d2-4874-8679-8bf048c43996",
+      "pos": [
+        6830,
+        -2770
+      ],
+      "size": [
+        210,
+        130
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "properties": {
+        "previewExposures": []
+      },
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 11418
+        },
+        {
+          "label": "left",
+          "name": "value",
+          "type": "INT",
+          "widget": {
+            "name": "value"
+          },
+          "link": null
+        },
+        {
+          "label": "right",
+          "name": "value_1",
+          "type": "INT",
+          "widget": {
+            "name": "value_1"
+          },
+          "link": null
+        },
+        {
+          "label": "top",
+          "name": "value_2",
+          "type": "INT",
+          "widget": {
+            "name": "value_2"
+          },
+          "link": null
+        },
+        {
+          "label": "bottom",
+          "name": "value_3",
+          "type": "INT",
+          "widget": {
+            "name": "value_3"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "IMAGE",
+          "name": "output",
+          "type": "IMAGE",
+          "links": [
+            11419
+          ]
+        }
+      ],
+      "widgets_values": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "widgets_values_named": {
+        "value": 0,
+        "value_1": 0,
+        "value_2": 0,
+        "value_3": 0
+      }
+    }
+  ],
+  "links": [
+    [
+      11418,
+      2149,
+      0,
+      5282,
+      0,
+      "IMAGE"
+    ],
+    [
+      11419,
+      5282,
+      0,
+      2150,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [],
+  "definitions": {
+    "subgraphs": [
+      {
+        "id": "09bdb928-69d2-4874-8679-8bf048c43996",
+        "version": 1,
+        "state": {
+          "lastGroupId": 36,
+          "lastNodeId": 5282,
+          "lastLinkId": 11419,
+          "lastRerouteId": 29
+        },
+        "revision": 0,
+        "config": {},
+        "name": "CROP (time)",
+        "inputNode": {
+          "id": -10,
+          "bounding": [
+            6990,
+            -1720,
+            128,
+            148
+          ]
+        },
+        "outputNode": {
+          "id": -20,
+          "bounding": [
+            7930,
+            -1720,
+            128,
+            68
+          ]
+        },
+        "inputs": [
+          {
+            "id": "7c101679-1772-4001-b8a3-47723fee96de",
+            "name": "image",
+            "type": "IMAGE",
+            "linkIds": [
+              3168,
+              3169
+            ],
+            "localized_name": "image",
+            "pos": [
+              7118.0000715255965,
+              -1689.9999904632539
+            ]
+          },
+          {
+            "id": "523158af-2b35-4918-b7a2-7ba914b883f3",
+            "name": "value",
+            "type": "INT",
+            "linkIds": [
+              3174
+            ],
+            "label": "left",
+            "pos": [
+              7118.0000715255965,
+              -1665.9999828338568
+            ]
+          },
+          {
+            "id": "3c3b8a05-f6e9-4a25-8c1a-0239fd07532a",
+            "name": "value_1",
+            "type": "INT",
+            "linkIds": [
+              3175
+            ],
+            "label": "right",
+            "pos": [
+              7118.0000715255965,
+              -1637.999973932894
+            ]
+          },
+          {
+            "id": "4e31d716-4cb7-4be5-9f9c-ea374e4c7051",
+            "name": "value_2",
+            "type": "INT",
+            "linkIds": [
+              3176
+            ],
+            "label": "top",
+            "pos": [
+              7118.0000715255965,
+              -1609.9999650319307
+            ]
+          },
+          {
+            "id": "21aa9bec-2903-4b4f-8aee-908ec6b52ffa",
+            "name": "value_3",
+            "type": "INT",
+            "linkIds": [
+              3177
+            ],
+            "label": "bottom",
+            "pos": [
+              7118.0000715255965,
+              -1581.9999866485553
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "id": "1462aebc-4784-4c17-b61c-e15765e0861e",
+            "name": "output",
+            "type": "IMAGE",
+            "linkIds": [
+              3184
+            ],
+            "localized_name": "output",
+            "label": "IMAGE",
+            "pos": [
+              7930,
+              -1690
+            ]
+          }
+        ],
+        "widgets": [],
+        "nodes": [
+          {
+            "id": 1972,
+            "type": "ImageCrop",
+            "pos": [
+              7650,
+              -1710
+            ],
+            "size": [
+              250,
+              130
+            ],
+            "flags": {},
+            "order": 0,
+            "mode": 0,
+            "properties": {
+              "Node name for S&R": "ImageCrop",
+              "cnr_id": "comfy-core",
+              "ver": "0.3.54"
+            },
+            "inputs": [
+              {
+                "localized_name": "image",
+                "name": "image",
+                "type": "IMAGE",
+                "link": 3168
+              },
+              {
+                "localized_name": "width",
+                "name": "width",
+                "type": "INT",
+                "widget": {
+                  "name": "width"
+                },
+                "link": 3162
+              },
+              {
+                "localized_name": "height",
+                "name": "height",
+                "type": "INT",
+                "widget": {
+                  "name": "height"
+                },
+                "link": 3163
+              },
+              {
+                "localized_name": "x",
+                "name": "x",
+                "type": "INT",
+                "widget": {
+                  "name": "x"
+                },
+                "link": 3164
+              },
+              {
+                "localized_name": "y",
+                "name": "y",
+                "type": "INT",
+                "widget": {
+                  "name": "y"
+                },
+                "link": 3165
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "IMAGE",
+                "name": "IMAGE",
+                "type": "IMAGE",
+                "links": [
+                  3184
+                ]
+              }
+            ],
+            "widgets_values": [
+              512,
+              512,
+              0,
+              0
+            ],
+            "widgets_values_named": {
+              "width": 512,
+              "height": 512,
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "id": 1973,
+            "type": "GetImageSize",
+            "pos": [
+              7150,
+              -1710
+            ],
+            "size": [
+              140,
+              70
+            ],
+            "flags": {},
+            "order": 1,
+            "mode": 0,
+            "properties": {
+              "Node name for S&R": "GetImageSize"
+            },
+            "inputs": [
+              {
+                "localized_name": "image",
+                "name": "image",
+                "type": "IMAGE",
+                "link": 3169
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "width",
+                "name": "width",
+                "type": "INT",
+                "links": [
+                  3166
+                ]
+              },
+              {
+                "localized_name": "height",
+                "name": "height",
+                "type": "INT",
+                "links": [
+                  3160
+                ]
+              },
+              {
+                "localized_name": "batch_size",
+                "name": "batch_size",
+                "type": "INT",
+                "links": []
+              }
+            ]
+          },
+          {
+            "id": 1975,
+            "type": "ComfyMathExpression",
+            "pos": [
+              7400,
+              -1710
+            ],
+            "size": [
+              210,
+              190
+            ],
+            "flags": {},
+            "order": 2,
+            "mode": 0,
+            "properties": {
+              "Node name for S&R": "ComfyMathExpression"
+            },
+            "inputs": [
+              {
+                "name": "values",
+                "type": "COMFY_AUTOGROW_V3",
+                "link": null
+              },
+              {
+                "localized_name": "a",
+                "name": "values.a",
+                "shape": 7,
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": 3166
+              },
+              {
+                "localized_name": "b",
+                "name": "values.b",
+                "shape": 7,
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": 3180
+              },
+              {
+                "localized_name": "c",
+                "name": "values.c",
+                "shape": 7,
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": 3181
+              },
+              {
+                "localized_name": "d",
+                "name": "values.d",
+                "shape": 7,
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "FLOAT",
+                "name": "FLOAT",
+                "type": "FLOAT",
+                "links": []
+              },
+              {
+                "localized_name": "INT",
+                "name": "INT",
+                "type": "INT",
+                "links": [
+                  3162
+                ]
+              },
+              {
+                "localized_name": "BOOL",
+                "name": "BOOL",
+                "type": "BOOLEAN",
+                "links": []
+              }
+            ],
+            "widgets_values": [
+              "a - b - c"
+            ],
+            "widgets_values_named": {
+              "expression": "a - b - c"
+            }
+          },
+          {
+            "id": 1976,
+            "type": "PrimitiveInt",
+            "pos": [
+              7150,
+              -1600
+            ],
+            "size": [
+              210,
+              90
+            ],
+            "flags": {},
+            "order": 3,
+            "mode": 0,
+            "properties": {
+              "Node name for S&R": "PrimitiveInt"
+            },
+            "inputs": [
+              {
+                "localized_name": "value",
+                "name": "value",
+                "type": "INT",
+                "widget": {
+                  "name": "value"
+                },
+                "link": 3174
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "INT",
+                "name": "INT",
+                "type": "INT",
+                "links": [
+                  3164,
+                  3180
+                ]
+              }
+            ],
+            "title": "left",
+            "widgets_values": [
+              0,
+              "fixed"
+            ],
+            "widgets_values_named": {
+              "value": 0,
+              "control_after_generate": "fixed"
+            }
+          },
+          {
+            "id": 1977,
+            "type": "PrimitiveInt",
+            "pos": [
+              7150,
+              -1470
+            ],
+            "size": [
+              210,
+              90
+            ],
+            "flags": {},
+            "order": 4,
+            "mode": 0,
+            "properties": {
+              "Node name for S&R": "PrimitiveInt"
+            },
+            "inputs": [
+              {
+                "localized_name": "value",
+                "name": "value",
+                "type": "INT",
+                "widget": {
+                  "name": "value"
+                },
+                "link": 3175
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "INT",
+                "name": "INT",
+                "type": "INT",
+                "links": [
+                  3181
+                ]
+              }
+            ],
+            "title": "right",
+            "widgets_values": [
+              0,
+              "fixed"
+            ],
+            "widgets_values_named": {
+              "value": 0,
+              "control_after_generate": "fixed"
+            }
+          },
+          {
+            "id": 1978,
+            "type": "ComfyMathExpression",
+            "pos": [
+              7400,
+              -1470
+            ],
+            "size": [
+              210,
+              190
+            ],
+            "flags": {},
+            "order": 5,
+            "mode": 0,
+            "properties": {
+              "Node name for S&R": "ComfyMathExpression"
+            },
+            "inputs": [
+              {
+                "name": "values",
+                "type": "COMFY_AUTOGROW_V3",
+                "link": null
+              },
+              {
+                "localized_name": "a",
+                "name": "values.a",
+                "shape": 7,
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": 3160
+              },
+              {
+                "localized_name": "b",
+                "name": "values.b",
+                "shape": 7,
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": 3182
+              },
+              {
+                "localized_name": "c",
+                "name": "values.c",
+                "shape": 7,
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": 3183
+              },
+              {
+                "localized_name": "d",
+                "name": "values.d",
+                "shape": 7,
+                "type": "FLOAT,INT,BOOLEAN",
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "FLOAT",
+                "name": "FLOAT",
+                "type": "FLOAT",
+                "links": []
+              },
+              {
+                "localized_name": "INT",
+                "name": "INT",
+                "type": "INT",
+                "links": [
+                  3163
+                ]
+              },
+              {
+                "localized_name": "BOOL",
+                "name": "BOOL",
+                "type": "BOOLEAN",
+                "links": []
+              }
+            ],
+            "widgets_values": [
+              "a - b - c"
+            ],
+            "widgets_values_named": {
+              "expression": "a - b - c"
+            }
+          },
+          {
+            "id": 1979,
+            "type": "PrimitiveInt",
+            "pos": [
+              7150,
+              -1340
+            ],
+            "size": [
+              210,
+              90
+            ],
+            "flags": {},
+            "order": 6,
+            "mode": 0,
+            "properties": {
+              "Node name for S&R": "PrimitiveInt"
+            },
+            "inputs": [
+              {
+                "localized_name": "value",
+                "name": "value",
+                "type": "INT",
+                "widget": {
+                  "name": "value"
+                },
+                "link": 3176
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "INT",
+                "name": "INT",
+                "type": "INT",
+                "links": [
+                  3165,
+                  3182
+                ]
+              }
+            ],
+            "title": "top",
+            "widgets_values": [
+              0,
+              "fixed"
+            ],
+            "widgets_values_named": {
+              "value": 0,
+              "control_after_generate": "fixed"
+            }
+          },
+          {
+            "id": 1980,
+            "type": "PrimitiveInt",
+            "pos": [
+              7150,
+              -1210
+            ],
+            "size": [
+              210,
+              90
+            ],
+            "flags": {},
+            "order": 7,
+            "mode": 0,
+            "properties": {
+              "Node name for S&R": "PrimitiveInt"
+            },
+            "inputs": [
+              {
+                "localized_name": "value",
+                "name": "value",
+                "type": "INT",
+                "widget": {
+                  "name": "value"
+                },
+                "link": 3177
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "INT",
+                "name": "INT",
+                "type": "INT",
+                "links": [
+                  3183
+                ]
+              }
+            ],
+            "title": "bottom",
+            "widgets_values": [
+              0,
+              "fixed"
+            ],
+            "widgets_values_named": {
+              "value": 0,
+              "control_after_generate": "fixed"
+            }
+          }
+        ],
+        "groups": [],
+        "links": [
+          {
+            "id": 3162,
+            "origin_id": 1975,
+            "origin_slot": 1,
+            "target_id": 1972,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 3163,
+            "origin_id": 1978,
+            "origin_slot": 1,
+            "target_id": 1972,
+            "target_slot": 2,
+            "type": "INT"
+          },
+          {
+            "id": 3164,
+            "origin_id": 1976,
+            "origin_slot": 0,
+            "target_id": 1972,
+            "target_slot": 3,
+            "type": "INT"
+          },
+          {
+            "id": 3165,
+            "origin_id": 1979,
+            "origin_slot": 0,
+            "target_id": 1972,
+            "target_slot": 4,
+            "type": "INT"
+          },
+          {
+            "id": 3184,
+            "origin_id": 1972,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 3166,
+            "origin_id": 1973,
+            "origin_slot": 0,
+            "target_id": 1975,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 3180,
+            "origin_id": 1976,
+            "origin_slot": 0,
+            "target_id": 1975,
+            "target_slot": 2,
+            "type": "INT"
+          },
+          {
+            "id": 3181,
+            "origin_id": 1977,
+            "origin_slot": 0,
+            "target_id": 1975,
+            "target_slot": 3,
+            "type": "INT"
+          },
+          {
+            "id": 3160,
+            "origin_id": 1973,
+            "origin_slot": 1,
+            "target_id": 1978,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 3182,
+            "origin_id": 1979,
+            "origin_slot": 0,
+            "target_id": 1978,
+            "target_slot": 2,
+            "type": "INT"
+          },
+          {
+            "id": 3183,
+            "origin_id": 1980,
+            "origin_slot": 0,
+            "target_id": 1978,
+            "target_slot": 3,
+            "type": "INT"
+          },
+          {
+            "id": 3168,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 1972,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 3169,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 1973,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 3174,
+            "origin_id": -10,
+            "origin_slot": 1,
+            "target_id": 1976,
+            "target_slot": 0,
+            "type": "INT"
+          },
+          {
+            "id": 3175,
+            "origin_id": -10,
+            "origin_slot": 2,
+            "target_id": 1977,
+            "target_slot": 0,
+            "type": "INT"
+          },
+          {
+            "id": 3176,
+            "origin_id": -10,
+            "origin_slot": 3,
+            "target_id": 1979,
+            "target_slot": 0,
+            "type": "INT"
+          },
+          {
+            "id": 3177,
+            "origin_id": -10,
+            "origin_slot": 4,
+            "target_id": 1980,
+            "target_slot": 0,
+            "type": "INT"
+          }
+        ],
+        "extra": {}
+      }
+    ]
+  },
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 1,
+      "offset": [
+        -5083.855598380337,
+        3668.4989250327126
+      ]
+    },
+    "frontendVersion": "1.62.3",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "version": 0.4
+}

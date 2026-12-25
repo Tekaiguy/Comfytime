@@ -1,0 +1,552 @@
+{
+  "id": "b5321dd8-3fe3-4339-b024-15fe9f94c803",
+  "revision": 0,
+  "last_node_id": 2150,
+  "last_link_id": 3588,
+  "nodes": [
+    {
+      "id": 2148,
+      "type": "ef9218e1-efdd-49b0-8581-077028265c4c",
+      "pos": [
+        6830,
+        -2770
+      ],
+      "size": [
+        170,
+        30
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "properties": {
+        "previewExposures": []
+      },
+      "inputs": [
+        {
+          "label": "image",
+          "name": "source",
+          "type": "IMAGE",
+          "link": 3587
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            3588
+          ]
+        }
+      ],
+      "title": "CUTOUT (time)"
+    },
+    {
+      "id": 2149,
+      "type": "LoadImage",
+      "pos": [
+        6590,
+        -2770
+      ],
+      "size": [
+        210,
+        330
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            3587
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "example.png",
+        "image"
+      ],
+      "widgets_values_named": {
+        "image": "example.png",
+        "upload": "image"
+      }
+    },
+    {
+      "id": 2150,
+      "type": "PreviewImage",
+      "pos": [
+        7030,
+        -2770
+      ],
+      "size": [
+        210,
+        330
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      },
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 3588
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "widgets_values": [],
+      "widgets_values_named": {}
+    }
+  ],
+  "links": [
+    [
+      3587,
+      2149,
+      0,
+      2148,
+      0,
+      "IMAGE"
+    ],
+    [
+      3588,
+      2148,
+      0,
+      2150,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [],
+  "definitions": {
+    "subgraphs": [
+      {
+        "id": "ef9218e1-efdd-49b0-8581-077028265c4c",
+        "version": 1,
+        "state": {
+          "lastGroupId": 22,
+          "lastNodeId": 2150,
+          "lastLinkId": 3588,
+          "lastRerouteId": 1
+        },
+        "revision": 0,
+        "config": {},
+        "name": "CUTOUT (time)",
+        "inputNode": {
+          "id": -10,
+          "bounding": [
+            3940,
+            -300,
+            128,
+            68
+          ]
+        },
+        "outputNode": {
+          "id": -20,
+          "bounding": [
+            4850,
+            -370,
+            128,
+            68
+          ]
+        },
+        "inputs": [
+          {
+            "id": "6e00f3a9-cf5d-420f-89a1-4bb7a7c956a7",
+            "name": "source",
+            "type": "IMAGE",
+            "linkIds": [
+              3582,
+              3583,
+              3584
+            ],
+            "label": "image",
+            "pos": [
+              4068,
+              -270
+            ]
+          }
+        ],
+        "outputs": [
+          {
+            "id": "9ec3c03a-3d53-4851-81bc-ffb2df9ad279",
+            "name": "IMAGE",
+            "type": "IMAGE",
+            "linkIds": [
+              3575
+            ],
+            "localized_name": "IMAGE",
+            "pos": [
+              4850,
+              -340
+            ]
+          }
+        ],
+        "widgets": [],
+        "nodes": [
+          {
+            "id": 2142,
+            "type": "ImageCompositeMasked",
+            "pos": [
+              4600,
+              -360
+            ],
+            "size": [
+              220,
+              150
+            ],
+            "flags": {},
+            "order": 3,
+            "mode": 0,
+            "properties": {
+              "Node name for S&R": "ImageCompositeMasked"
+            },
+            "inputs": [
+              {
+                "localized_name": "destination",
+                "name": "destination",
+                "type": "IMAGE",
+                "link": 3571
+              },
+              {
+                "localized_name": "source",
+                "name": "source",
+                "type": "IMAGE",
+                "link": 3582
+              },
+              {
+                "localized_name": "mask",
+                "name": "mask",
+                "shape": 7,
+                "type": "MASK",
+                "link": 3574
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "IMAGE",
+                "name": "IMAGE",
+                "type": "IMAGE",
+                "links": [
+                  3575
+                ]
+              }
+            ],
+            "widgets_values": [
+              0,
+              0,
+              false
+            ],
+            "widgets_values_named": {
+              "x": 0,
+              "y": 0,
+              "resize_source": false
+            }
+          },
+          {
+            "id": 2139,
+            "type": "RemoveBackground",
+            "pos": [
+              4380,
+              -190
+            ],
+            "size": [
+              210,
+              80
+            ],
+            "flags": {},
+            "order": 1,
+            "mode": 0,
+            "properties": {
+              "Node name for S&R": "RemoveBackground"
+            },
+            "inputs": [
+              {
+                "localized_name": "bg_removal_model",
+                "name": "bg_removal_model",
+                "type": "BACKGROUND_REMOVAL",
+                "link": 3568
+              },
+              {
+                "localized_name": "image",
+                "name": "image",
+                "type": "IMAGE",
+                "link": 3583
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "mask",
+                "name": "mask",
+                "type": "MASK",
+                "links": [
+                  3574
+                ]
+              }
+            ],
+            "widgets_values": [
+              1024
+            ],
+            "widgets_values_named": {
+              "resolution": 1024
+            }
+          },
+          {
+            "id": 2141,
+            "type": "EmptyImage",
+            "pos": [
+              4380,
+              -360
+            ],
+            "size": [
+              210,
+              130
+            ],
+            "flags": {},
+            "order": 2,
+            "mode": 0,
+            "properties": {
+              "Node name for S&R": "EmptyImage"
+            },
+            "inputs": [
+              {
+                "localized_name": "width",
+                "name": "width",
+                "type": "INT",
+                "widget": {
+                  "name": "width"
+                },
+                "link": 3585
+              },
+              {
+                "localized_name": "height",
+                "name": "height",
+                "type": "INT",
+                "widget": {
+                  "name": "height"
+                },
+                "link": 3586
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "IMAGE",
+                "name": "IMAGE",
+                "type": "IMAGE",
+                "links": [
+                  3571
+                ]
+              }
+            ],
+            "widgets_values": [
+              1,
+              1,
+              1,
+              16777215
+            ],
+            "widgets_values_named": {
+              "width": 1,
+              "height": 1,
+              "batch_size": 1,
+              "color": 16777215
+            }
+          },
+          {
+            "id": 2140,
+            "type": "LoadBackgroundRemovalModel",
+            "pos": [
+              4100,
+              -190
+            ],
+            "size": [
+              270,
+              60
+            ],
+            "flags": {},
+            "order": 0,
+            "mode": 0,
+            "properties": {
+              "Node name for S&R": "LoadBackgroundRemovalModel"
+            },
+            "inputs": [],
+            "outputs": [
+              {
+                "localized_name": "bg_model",
+                "name": "bg_model",
+                "type": "BACKGROUND_REMOVAL",
+                "links": [
+                  3568
+                ]
+              }
+            ],
+            "widgets_values": [
+              "birefnet.safetensors"
+            ],
+            "widgets_values_named": {
+              "bg_removal_name": "birefnet.safetensors"
+            }
+          },
+          {
+            "id": 2147,
+            "type": "GetImageSize",
+            "pos": [
+              4230,
+              -340
+            ],
+            "size": [
+              140,
+              70
+            ],
+            "flags": {},
+            "order": 4,
+            "mode": 0,
+            "properties": {
+              "Node name for S&R": "GetImageSize"
+            },
+            "inputs": [
+              {
+                "localized_name": "image",
+                "name": "image",
+                "type": "IMAGE",
+                "link": 3584
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "width",
+                "name": "width",
+                "type": "INT",
+                "links": [
+                  3585
+                ]
+              },
+              {
+                "localized_name": "height",
+                "name": "height",
+                "type": "INT",
+                "links": [
+                  3586
+                ]
+              },
+              {
+                "localized_name": "batch_size",
+                "name": "batch_size",
+                "type": "INT",
+                "links": null
+              }
+            ]
+          }
+        ],
+        "groups": [],
+        "links": [
+          {
+            "id": 3571,
+            "origin_id": 2141,
+            "origin_slot": 0,
+            "target_id": 2142,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 3568,
+            "origin_id": 2140,
+            "origin_slot": 0,
+            "target_id": 2139,
+            "target_slot": 0,
+            "type": "BACKGROUND_REMOVAL"
+          },
+          {
+            "id": 3575,
+            "origin_id": 2142,
+            "origin_slot": 0,
+            "target_id": -20,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
+            "id": 3585,
+            "origin_id": 2147,
+            "origin_slot": 0,
+            "target_id": 2141,
+            "target_slot": 0,
+            "type": "INT"
+          },
+          {
+            "id": 3586,
+            "origin_id": 2147,
+            "origin_slot": 1,
+            "target_id": 2141,
+            "target_slot": 1,
+            "type": "INT"
+          },
+          {
+            "id": 3574,
+            "origin_id": 2139,
+            "origin_slot": 0,
+            "target_id": 2142,
+            "target_slot": 2,
+            "type": "MASK"
+          },
+          {
+            "id": 3582,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 2142,
+            "target_slot": 1,
+            "type": "IMAGE"
+          },
+          {
+            "id": 3583,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 2139,
+            "target_slot": 1,
+            "type": "IMAGE"
+          },
+          {
+            "id": 3584,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 2147,
+            "target_slot": 0,
+            "type": "IMAGE"
+          }
+        ],
+        "extra": {}
+      }
+    ]
+  },
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 1,
+      "offset": [
+        -5109.1582067400395,
+        3656.5357573541314
+      ]
+    },
+    "frontendVersion": "1.62.3",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "version": 0.4
+}
