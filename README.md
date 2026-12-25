@@ -4,14 +4,14 @@
 # ![Logo](images/logo.png)
 ### ComfyUI workflows & subgraphs by Luckytime
 
-Assets may have been created with AI assistance. Assets may require custom nodes.
+Assets may require custom nodes.
 </div>
 
 ### Table of Contents
 - [2x3](#2x3)
-- [Extrude](#extrude)
 - [Crop](#crop)
 - [Cutout](#cutout)
+- [Extrude](#extrude)
 - [Ideogram 4.6 Masked Edit](#ideogram-46-masked-edit)
 - [Info](#info)
 
@@ -30,22 +30,6 @@ This subgraph calculates how many pixels would need to be added or subtracted to
 </div>
 
 This could probably be adapted for more aspect ratios and a custom combo, for future reference.
-
-# Extrude
-
-<div align="center">
-
-![Extrude1](images/extrude1.png)
-</div>
-
-This subgraph does something you can't find anywhere else. If you ask anyone else how to extrude an image, they are obligated to pull out a sacrificial dagger and slit their own throat to keep the secret from getting out. With this subgraph, you get it for free.
-
-<div align="center">
-
-![Extrude2](images/extrude2.png)
-</div>
-
-Here it is. Every edge and corner is procedurally cropped to 1 pixel, then resized before all the pieces are composited on a canvas with a predefined area. And remember: I am NOT suicidal.
 
 # Crop
 
@@ -76,6 +60,22 @@ It removes the background and composites the subject on a white background, usef
 
 ![Cutout2](images/cutout2.png)
 </div>
+
+# Extrude
+
+<div align="center">
+
+![Extrude1](images/extrude1.png)
+</div>
+
+This subgraph does something you can't find anywhere else. If you ask anyone else how to extrude an image, they are obligated to pull out a sacrificial dagger and slit their own throat to keep the secret from getting out. With this subgraph, you get it for free.
+
+<div align="center">
+
+![Extrude2](images/extrude2.png)
+</div>
+
+Here it is. Every edge and corner is procedurally cropped to 1 pixel, then resized before all the pieces are composited on a canvas with a predefined area. And remember: I am NOT suicidal.
 
 # Ideogram 4.6 Masked Edit
 
