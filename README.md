@@ -7,6 +7,14 @@
 Assets may have been created with AI assistance. Assets may require custom nodes.
 </div>
 
+### Table of Contents
+- [2:3](#2:3)
+- [Extrude](#extrude)
+- [Crop](#crop)
+- [Cutout](#cutout)
+- [Ideogram 4.6 Masked Edit](#ideogram-4.6-masked-edit)
+- [Info](#info)
+
 # 2:3
 
 <div align="center">
@@ -82,6 +90,7 @@ This workflow uses Ideogram 4.6 to edit images without altering any pixels that 
 
 ![Ideogram2](images/ideogram2.png)
 </div>
+
 The Mask subgraph also pads the image to 32 pixels on both edges to avoid pixel drift.
 
 <div align="center">
