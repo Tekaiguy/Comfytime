@@ -4,7 +4,8 @@
 # ![Logo](images/logo.png)
 ### ComfyUI workflows & subgraphs by Luckytime
 
-Some assets been created with AI assistance. Assets may require custom nodes out of necessity.
+Assets may have been created with AI assistance. Assets may require custom nodes.
+</div>
 
 # 2:3
 
