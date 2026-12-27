@@ -16,6 +16,7 @@ Assets may require custom nodes.
 - [Extrude](#extrude)
 - [Factor](#factor)
 - [Info](#info)
+- [Square](#square)
 
 ### Workflows
 - [Ideogram 4.6 Masked Edit](#ideogram-46-masked-edit)
@@ -156,4 +157,20 @@ The Power Puter is currently the only node I'm aware of that can programmaticall
 <div align="center">
 
 ![Info2](images/info2.png)
+</div>
+
+# Square
+
+This subgraph pads an image with black bars to make it square, even if the image has an odd dimension. Square images are useful in avoiding pixel drift when editing with certain models like Qwen Image 2.1.
+
+<div align="center">
+
+![Square1](images/square1.png)
+</div>
+
+This subgraph could be adapted for outpainting, which is useful for IPAdapter Plus, which otherwise crops images to a square.
+
+<div align="center">
+
+![Square2](images/square2.png)
 </div>
