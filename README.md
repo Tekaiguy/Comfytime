@@ -93,12 +93,12 @@ Here it is. Every edge and corner is procedurally cropped to 1 pixel, then resiz
 
 # Factor
 
+This subgraph factorizes an image's width and height together and gives a list starting with the smallest factor. Factors are the numbers you can scale the image by while keeping the original aspect ratio.
+
 <div align="center">
 
 ![Factor1](images/factor1.png)
 </div>
-
-This subgraph factorizes an image's width and height together and gives a list starting with the smallest factor. Factors are the numbers you can scale the image by while keeping the original aspect ratio.
 
 For example: a 5x10 image has an aspect ratio of 1x2. If you scale it by 0.5 you get an aspect ratio of 2x5, but if you scale it by 0.2 you retain the original aspect ratio. So 0.2 is a factor of this image while 0.5 is not.
 
