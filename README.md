@@ -14,6 +14,7 @@ Assets may require custom nodes.
 - [Crop](#crop)
 - [Cutout](#cutout)
 - [Extrude](#extrude)
+- [Factor](#factor)
 - [Info](#info)
 
 ### Workflows
