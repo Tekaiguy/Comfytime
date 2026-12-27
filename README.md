@@ -159,6 +159,8 @@ The Power Puter is currently the only node I'm aware of that can programmaticall
 ![Info2](images/info2.png)
 </div>
 
+<br>
+
 # Square
 
 This subgraph pads an image with black bars to make it square, even if the image has an odd dimension. Square images are useful in avoiding pixel drift when editing with certain models like Qwen Image 2.1.
