@@ -12,8 +12,8 @@
         -2770
       ],
       "size": [
-        150,
-        50
+        170,
+        40
       ],
       "flags": {
         "collapsed": false
@@ -38,13 +38,14 @@
             11864
           ]
         }
-      ]
+      ],
+      "title": "FACTOR (time)"
     },
     {
       "id": 5518,
       "type": "Display Any (rgthree)",
       "pos": [
-        7250,
+        7270,
         -2770
       ],
       "size": [
@@ -147,7 +148,7 @@
         },
         "revision": 0,
         "config": {},
-        "name": "FACTOR",
+        "name": "FACTOR (time)",
         "inputNode": {
           "id": -10,
           "bounding": [
@@ -176,7 +177,7 @@
             ],
             "localized_name": "image",
             "pos": [
-              7798,
+              7798.000048955294,
               -1650
             ]
           }
@@ -1080,28 +1081,12 @@
         "groups": [],
         "links": [
           {
-            "id": 11524,
-            "origin_id": 4662,
-            "origin_slot": 0,
-            "target_id": 5349,
-            "target_slot": 0,
-            "type": "STRING"
-          },
-          {
             "id": 11525,
             "origin_id": 5349,
             "origin_slot": 0,
             "target_id": -20,
             "target_slot": 0,
             "type": "STRING"
-          },
-          {
-            "id": 9524,
-            "origin_id": -10,
-            "origin_slot": 0,
-            "target_id": 4520,
-            "target_slot": 0,
-            "type": "IMAGE"
           },
           {
             "id": 9637,
@@ -1224,6 +1209,22 @@
             "type": "FLOAT"
           },
           {
+            "id": 11524,
+            "origin_id": 4662,
+            "origin_slot": 0,
+            "target_id": 5349,
+            "target_slot": 0,
+            "type": "STRING"
+          },
+          {
+            "id": 9524,
+            "origin_id": -10,
+            "origin_slot": 0,
+            "target_id": 4520,
+            "target_slot": 0,
+            "type": "IMAGE"
+          },
+          {
             "id": 9831,
             "origin_id": 4661,
             "origin_slot": 3,
@@ -1257,8 +1258,8 @@
     "ds": {
       "scale": 1,
       "offset": [
-        -5205.443308686354,
-        3632.7684873102503
+        -5219.41566604451,
+        3628.2268328962973
       ]
     },
     "frontendVersion": "1.62.3",

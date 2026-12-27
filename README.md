@@ -8,36 +8,38 @@ Assets may require custom nodes.
 </div>
 
 ## Table of Contents
+
 ### Subgraphs
 - [2x3](#2x3)
 - [Crop](#crop)
 - [Cutout](#cutout)
 - [Extrude](#extrude)
 - [Info](#info)
+
 ### Workflows
 - [Ideogram 4.6 Masked Edit](#ideogram-46-masked-edit)
 
 <br>
 
-# 2x3 <small>(subgraph)</small>
+# 2x3
+
+This subgraph calculates how many pixels would need to be added or subtracted to each dimension to reach a 2x3 aspect ratio. It accounts for orientation and calculates the upper and lower bound at the same time.
 
 <div align="center">
 
 ![TwoThree1](images/twothree1.png)
 </div>
 
-This subgraph calculates how many pixels would need to be added or subtracted to each dimension to reach a 2x3 aspect ratio. It accounts for orientation and calculates the upper and lower bound at the same time.
+This could probably be adapted for more aspect ratios and a custom combo, for future reference.
 
 <div align="center">
 
 ![TwoThree2](images/twothree2.png)
 </div>
 
-This could probably be adapted for more aspect ratios and a custom combo, for future reference.
-
 <br>
 
-# Crop <small>(subgraph)</small>
+# Crop
 
 <div align="center">
 
@@ -55,7 +57,7 @@ The original crop node is used inside the subgraph, but is being deprecated and 
 
 <br>
 
-# Cutout <small>(subgraph)</small>
+# Cutout
 
 <div align="center">
 
@@ -71,7 +73,7 @@ This subgraph removes the background and composites the subject on a white backg
 
 <br>
 
-# Extrude <small>(subgraph)</small>
+# Extrude
 
 <div align="center">
 
@@ -89,7 +91,7 @@ Here it is. Every edge and corner is procedurally cropped to 1 pixel, then resiz
 
 <br>
 
-# Factor <small>(subgraph)</small>
+# Factor
 
 <div align="center">
 
@@ -114,7 +116,7 @@ To output more or fewer lines, change in the number of loops circled in the imag
 
 <br>
 
-# Ideogram 4.6 Masked Edit <small>(workflow)</small>
+# Ideogram 4.6 Masked Edit
 
 <div align="center">
 
@@ -139,7 +141,7 @@ The Edit subgraph crops the extra padding afterward and the image is composited 
 
 <br>
 
-# Info <small>(subgraph)</small>
+# Info
 
 <div align="center">
 
