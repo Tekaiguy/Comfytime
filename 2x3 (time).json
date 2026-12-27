@@ -111,7 +111,8 @@
             11573
           ]
         }
-      ]
+      ],
+      "title": "2x3 (time)"
     }
   ],
   "links": [
@@ -146,7 +147,7 @@
         },
         "revision": 0,
         "config": {},
-        "name": "2:3 (time)",
+        "name": "2x3 (time)",
         "inputNode": {
           "id": -10,
           "bounding": [
